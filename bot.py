@@ -36,9 +36,9 @@ BOT_TOKEN     = os.getenv("BOT_TOKEN",     "")
 _raw = os.getenv("ALLOWED_CHAT_IDS", "")
 ALLOWED_CHAT_IDS: set[int] = {int(x.strip()) for x in _raw.split(",") if x.strip()}
 
-UPLOADS_DIR = Path("./uploads")
+UPLOADS_DIR = Path("/app/uploads")
 UPLOADS_DIR.mkdir(exist_ok=True)
-DB_PATH = "receipts.db"
+DB_PATH = "/app/receipts.db"
 
 # Category name → Sure category ID (fetched once at startup)
 SURE_HEADERS = {"X-Api-Key": SURE_API_KEY, "Content-Type": "application/json"}

@@ -44,14 +44,14 @@ ollama pull gemma4:26b
 ### 3. Run with Docker
 
 ```bash
-docker build -t rec-parser .
+docker build -t receipt-parser .
 
 docker run -d \
-  --name rec-parser \
+  --name receipt-parser \
   --env-file .env \
   -v $(pwd)/uploads:/app/uploads \
   -v $(pwd)/receipts.db:/app/receipts.db \
-  rec-parser
+  receipt-parser
 ```
 
 ## Bot usage
