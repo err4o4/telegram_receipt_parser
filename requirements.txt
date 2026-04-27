@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+httpx
+pillow
+pillow-heif
+python-multipart
+python-telegram-bot>=20.0
