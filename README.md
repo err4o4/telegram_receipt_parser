@@ -48,6 +48,7 @@ docker build -t receipt-parser .
 
 docker run -d \
   --name receipt-parser \
+  --restart unless-stopped \
   --env-file .env \
   -v $(pwd)/uploads:/app/uploads \
   -v $(pwd)/receipts.db:/app/receipts.db \
